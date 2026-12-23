@@ -185,12 +185,3 @@ kubectl get deployment
 ```
 
 🎉 Congratulations! You’ve built a Kubernetes cluster with Vagrant + Kubeadm + containerd like a true DevOps pro ⚡
-
-
-
-```
-👨‍💻 Author: Ja’far Khalaf
-📧 Email: jafarkhalaf222@gmail.com
-🌐 Location: Jordan 🇯🇴
-🧩 Skills: DevSecOps | Cloud | Jenkins | Docker | Kubernetes | Terraform
-```
